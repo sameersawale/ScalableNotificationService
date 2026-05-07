@@ -1,0 +1,120 @@
+5/2/2026, 6:14:28 AM | ERROR | KeytarEncryptionStrategy | Failed to initialize keytar module | {
+  error: {
+    type: 'Error',
+    message: 'Error loading shared library libsecret-1.so.0: No such file or directory (needed by /usr/src/app/redisinsight/api/node_modules/keytar/build/Release/keytar.node)',
+    stack: undefined,
+    cause: undefined
+  },
+  data: undefined
+}
+5/2/2026, 6:16:51 AM | ERROR | IoredisRedisConnectionStrategy | Failed connection to the redis database. | {
+  error: {
+    type: 'Error',
+    message: 'connect ECONNREFUSED 127.0.0.1:6379',
+    stack: undefined,
+    cause: undefined
+  },
+  data: [
+    {
+      sessionMetadata: {
+        data: { data: undefined, requestMetadata: {}, uniqueId: undefined },
+        userId: '1',
+        accountId: '1',
+        sessionId: '1',
+        correlationId: 'edfd4013-48c3-42bb-b82f-012fae509b7d',
+        uniqueId: undefined
+      },
+      databaseId: 'b5b68f9f-197a-4c27-9aad-4478f9681e1c',
+      context: 'Common'
+    }
+  ]
+}
+5/2/2026, 6:16:51 AM | ERROR | DatabaseService | Failed to add database. | {
+  error: {
+    type: 'RedisConnectionUnavailableException',
+    message: 'Could not connect to 127.0.0.1:6379, please check the connection details.',
+    stack: undefined,
+    cause: {
+      type: 'Error',
+      message: 'connect ECONNREFUSED 127.0.0.1:6379',
+      stack: undefined,
+      cause: undefined
+    }
+  },
+  sessionMetadata: {
+    data: { data: undefined, requestMetadata: {}, uniqueId: undefined },
+    userId: '1',
+    accountId: '1',
+    sessionId: '1',
+    correlationId: 'edfd4013-48c3-42bb-b82f-012fae509b7d',
+    uniqueId: undefined
+  },
+  data: undefined
+}
+5/2/2026, 6:16:51 AM | ERROR | IoredisRedisConnectionStrategy | Failed connection to the redis database. | {
+  error: {
+    type: 'Error',
+    message: 'connect ECONNREFUSED 127.0.0.1:6379',
+    stack: undefined,
+    cause: undefined
+  },
+  data: [
+    {
+      sessionMetadata: {
+        data: { data: undefined, requestMetadata: {}, uniqueId: undefined },
+        userId: '1',
+        accountId: '1',
+        sessionId: '1',
+        correlationId: 'edfd4013-48c3-42bb-b82f-012fae509b7d',
+        uniqueId: undefined
+      },
+      databaseId: 'b5b68f9f-197a-4c27-9aad-4478f9681e1c',
+      context: 'Common'
+    }
+  ]
+}
+5/2/2026, 6:16:52 AM | ERROR | IoredisRedisConnectionStrategy | Failed connection to the redis database. | {
+  error: {
+    type: 'Error',
+    message: 'connect ECONNREFUSED 127.0.0.1:6379',
+    stack: undefined,
+    cause: undefined
+  },
+  data: [
+    {
+      sessionMetadata: {
+        data: { data: undefined, requestMetadata: {}, uniqueId: undefined },
+        userId: '1',
+        accountId: '1',
+        sessionId: '1',
+        correlationId: 'edfd4013-48c3-42bb-b82f-012fae509b7d',
+        uniqueId: undefined
+      },
+      databaseId: 'b5b68f9f-197a-4c27-9aad-4478f9681e1c',
+      context: 'Common'
+    }
+  ]
+}
+5/2/2026, 9:26:04 AM | ERROR | GlobalNotificationProvider | Unable to download or parse notifications json. getaddrinfo ENOTFOUND github.com | {
+  error: {
+    type: 'AxiosError',
+    message: 'getaddrinfo ENOTFOUND github.com',
+    stack: undefined,
+    cause: {
+      type: 'Error',
+      message: 'getaddrinfo ENOTFOUND github.com',
+      stack: undefined,
+      cause: undefined
+    }
+  },
+  data: undefined
+}
+5/2/2026, 9:26:04 AM | ERROR | GlobalNotificationProvider | Unable to sync notifications with remote | {
+  error: {
+    type: 'InternalServerErrorException',
+    message: 'Unable to get and parse file from remote',
+    stack: undefined,
+    cause: undefined
+  },
+  data: [ { userId: '1', accountId: '1', sessionId: '1' } ]
+}
